@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "oxford",
+    "title": "牛津出现授课活动",
+    "year": 1096,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "11世纪末，中世纪的英格兰。",
+    "fun_fact": "牛津大学的教学活动至少可追溯到这一年。"
+  },
+  {
+    "id": "forbidden",
+    "title": "北京紫禁城初建完成",
+    "year": 1420,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "15世纪初，明代永乐年间。",
+    "fun_fact": "紫禁城在明成祖迁都北京前夕基本建成。"
+  },
+  {
+    "id": "gutenberg",
+    "title": "古腾堡《圣经》印刷完成（约）",
+    "year": 1455,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "15世纪中叶，欧洲从中世纪向近代过渡。",
+    "fun_fact": "印刷技术改变了欧洲书籍的传播方式。"
+  },
+  {
+    "id": "columbus",
+    "title": "哥伦布首次抵达美洲",
+    "year": 1492,
+    "category": "古代",
+    "bias_tag": "look_old_act_new",
+    "hint": "15世纪末，欧洲大航海时代初期。",
+    "fun_fact": "这是他的第一次跨大西洋航行。"
+  },
+  {
+    "id": "louvre",
+    "title": "卢浮宫作为公共博物馆开放",
+    "year": 1793,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "18世纪末，法国大革命期间。",
+    "fun_fact": "原王宫转变为面向公众的艺术博物馆。"
+  },
+  {
+    "id": "stock",
+    "title": "纽约签署梧桐树协议",
+    "year": 1792,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "18世纪末，美国独立后的最初几十年。",
+    "fun_fact": "这份协议被视为纽约证券交易所的重要起点。"
+  },
+  {
+    "id": "pyramid",
+    "title": "胡夫金字塔建成（约）",
+    "year": -2560,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "公元前26世纪，古埃及古王国第四王朝。",
+    "fun_fact": "具体竣工年份无法精确确定，常用约数表示。"
+  },
+  {
+    "id": "cleopatra",
+    "title": "克利奥帕特拉七世去世",
+    "year": -30,
+    "category": "古代",
+    "bias_tag": "look_old_act_new",
+    "hint": "公元前1世纪后期，埃及托勒密王朝的末期。",
+    "fun_fact": "她生活的时代与胡夫金字塔相隔两千多年。"
+  },
+  {
+    "id": "qin",
+    "title": "秦统一六国",
+    "year": -221,
+    "category": "古代",
+    "bias_tag": "look_old_act_new",
+    "hint": "公元前3世纪后期，战国时代接近尾声。",
+    "fun_fact": "秦王嬴政完成统一并建立秦朝。"
+  },
+  {
+    "id": "colosseum",
+    "title": "罗马斗兽场举行落成典礼",
+    "year": 80,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "公元1世纪后期，罗马帝国弗拉维王朝。",
+    "fun_fact": "这座巨型竞技场于提图斯统治时期启用。"
+  },
+  {
+    "id": "paper",
+    "title": "蔡伦向汉和帝呈献造纸术改进成果",
+    "year": 105,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "公元2世纪初，东汉时期。",
+    "fun_fact": "不是纸的最早出现年代，而是史书记载的改进节点。"
+  },
+  {
+    "id": "pompeii",
+    "title": "庞贝被维苏威火山掩埋",
+    "year": 79,
+    "category": "古代",
+    "bias_tag": "look_old_act_new",
+    "hint": "公元1世纪后期，罗马帝国弗拉维王朝。",
+    "fun_fact": "火山灰保存了大量城市生活遗迹。"
+  },
+  {
+    "id": "coffee",
+    "title": "巴黎首批咖啡馆出现（约）",
+    "year": 1672,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "17世纪后期，法国路易十四在位时期。",
+    "fun_fact": "咖啡公共消费逐渐发展为城市社交习惯。"
+  },
+  {
+    "id": "newton",
+    "title": "《自然哲学的数学原理》出版",
+    "year": 1687,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "17世纪后期，欧洲科学革命后期。",
+    "fun_fact": "牛顿在书中系统阐述运动定律与万有引力。"
+  },
+  {
+    "id": "bank",
+    "title": "英格兰银行成立",
+    "year": 1694,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "17世纪末，英国光荣革命之后。",
+    "fun_fact": "它最初是为政府融资而设立的私人银行。"
+  },
+  {
+    "id": "taj",
+    "title": "泰姬陵建筑群完工（约）",
+    "year": 1653,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "17世纪中叶，印度莫卧儿帝国时期。",
+    "fun_fact": "主体陵墓与整个建筑群的完工年份并不相同。"
+  },
+  {
+    "id": "bicycle",
+    "title": "德莱斯展示无脚踏二轮车",
+    "year": 1817,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪10年代后半段，拿破仑战争结束后不久。",
+    "fun_fact": "骑乘者用脚蹬地推进，还没有脚踏板。"
+  },
+  {
+    "id": "photo",
+    "title": "尼埃普斯拍摄早期永久照片（约）",
+    "year": 1826,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪20年代后半段，蒸汽铁路刚起步的年代。",
+    "fun_fact": "《窗外景色》通常被认为是现存最早的相机照片之一。"
+  },
+  {
+    "id": "train",
+    "title": "斯托克顿—达灵顿铁路开通",
+    "year": 1825,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪20年代后半段，英国工业革命时期。",
+    "fun_fact": "它是早期使用蒸汽机车的公共铁路。"
+  },
+  {
+    "id": "morse",
+    "title": "摩尔斯电报发出著名长距离消息",
+    "year": 1844,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪40年代前半段，英国进入维多利亚时代不久。",
+    "fun_fact": "华盛顿与巴尔的摩之间建立了示范电报线路。"
+  },
+  {
+    "id": "levis",
+    "title": "李维斯公司创立",
+    "year": 1853,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪50年代前半段，加州淘金热时期。",
+    "fun_fact": "牛仔裤品牌的历史可以追溯到旧金山的干货生意。"
+  },
+  {
+    "id": "crystal",
+    "title": "水晶宫举办伦敦万国工业博览会",
+    "year": 1851,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "19世纪50年代前半段，维多利亚时代初期。",
+    "fun_fact": "这座建筑展示了工业化时代的新型建筑技术。"
+  },
+  {
+    "id": "darwin",
+    "title": "《物种起源》出版",
+    "year": 1859,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "19世纪50年代后半段，维多利亚时代，早于美国内战。",
+    "fun_fact": "达尔文系统说明了自然选择理论。"
+  },
+  {
+    "id": "bigben",
+    "title": "伦敦大本钟首次报时",
+    "year": 1859,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "19世纪50年代后半段，维多利亚时代，伦敦地铁开通之前。",
+    "fun_fact": "大本钟严格来说是钟塔内的大钟。"
+  },
+  {
+    "id": "subway",
+    "title": "伦敦地铁首段投入运营",
+    "year": 1863,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪60年代前半段，美国内战正在进行的年代。",
+    "fun_fact": "最早的线路使用蒸汽列车。"
+  },
+  {
+    "id": "redcross",
+    "title": "红十字国际委员会成立",
+    "year": 1863,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪60年代前半段，美国内战正在进行的年代。",
+    "fun_fact": "它的创立与国际人道救援的发展有关。"
+  },
+  {
+    "id": "nobel",
+    "title": "诺贝尔取得炸药专利",
+    "year": 1867,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪60年代后半段，日本明治时代开始前不久。",
+    "fun_fact": "此处指专利授予节点，而非相关成分首次发现。"
+  },
+  {
+    "id": "meiji",
+    "title": "日本明治时代开始",
+    "year": 1868,
+    "category": "古代",
+    "bias_tag": "look_old_act_new",
+    "hint": "19世纪60年代后半段，幕府退出政治舞台、明治维新开端。",
+    "fun_fact": "日本由幕府时代进入明治时期。"
+  },
+  {
+    "id": "suez",
+    "title": "苏伊士运河正式通航",
+    "year": 1869,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪60年代后半段，美国内战结束后的几年。",
+    "fun_fact": "显著缩短了欧洲与亚洲之间的海路距离。"
+  },
+  {
+    "id": "periodic",
+    "title": "门捷列夫发表元素周期表",
+    "year": 1869,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪60年代后半段，日本明治时代刚开始。",
+    "fun_fact": "表格为当时尚未发现的元素留下位置。"
+  },
+  {
+    "id": "met",
+    "title": "纽约大都会艺术博物馆成立",
+    "year": 1870,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "19世纪70年代前半段，美国内战结束后的重建时期。",
+    "fun_fact": "博物馆现藏有来自不同时代和地区的艺术品。"
+  },
+  {
+    "id": "yellowstone",
+    "title": "黄石国家公园设立",
+    "year": 1872,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪70年代前半段，美国内战结束后的重建时期。",
+    "fun_fact": "通常被称为世界首个国家公园。"
+  },
+  {
+    "id": "telephone",
+    "title": "贝尔取得电话专利",
+    "year": 1876,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪70年代后半段，美国独立宣言发表约一个世纪后。",
+    "fun_fact": "电话经多位发明者发展，此处取美国专利日期。"
+  },
+  {
+    "id": "impression",
+    "title": "首届印象派画展举行",
+    "year": 1874,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "19世纪70年代前半段，法国第三共和国初期。",
+    "fun_fact": "画展推动了印象派名称的流传。"
+  },
+  {
+    "id": "typewriter",
+    "title": "舒尔斯与格利登打字机开始销售",
+    "year": 1874,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪70年代前半段，美国内战结束约十年后。",
+    "fun_fact": "这种早期商用打字机采用 QWERTY 布局。"
+  },
+  {
+    "id": "bulb",
+    "title": "爱迪生展示长寿命白炽灯成果",
+    "year": 1879,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪70年代后半段，维多利亚时代后半段。",
+    "fun_fact": "并非电灯首次出现，而是实用白炽灯的重要节点。"
+  },
+  {
+    "id": "kodak",
+    "title": "柯达推出首款 Kodak 相机",
+    "year": 1888,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪80年代后半段，维多利亚时代后期。",
+    "fun_fact": "品牌以简化摄影流程扩大摄影用户群体。"
+  },
+  {
+    "id": "cocacola",
+    "title": "可口可乐首次售卖",
+    "year": 1886,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪80年代后半段，美国镀金时代。",
+    "fun_fact": "最初的销售发生在亚特兰大。"
+  },
+  {
+    "id": "eiffel",
+    "title": "埃菲尔铁塔落成",
+    "year": 1889,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "19世纪80年代后半段，法国大革命爆发约一个世纪后。",
+    "fun_fact": "最初作为博览会的标志性工程。"
+  },
+  {
+    "id": "nintendo",
+    "title": "任天堂创立",
+    "year": 1889,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪80年代后半段，日本明治时代。",
+    "fun_fact": "公司起初制作日本花札纸牌。"
+  },
+  {
+    "id": "basketball",
+    "title": "篮球运动诞生",
+    "year": 1891,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪90年代前半段，美国镀金时代后期。",
+    "fun_fact": "奈史密斯最初用桃篮作为球筐。"
+  },
+  {
+    "id": "xray",
+    "title": "伦琴发现 X 射线",
+    "year": 1895,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪90年代后半段，欧洲迈入现代物理学的前夜。",
+    "fun_fact": "随后这一发现被广泛用于医学检查。"
+  },
+  {
+    "id": "cinema",
+    "title": "卢米埃尔兄弟举行巴黎付费电影放映",
+    "year": 1895,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪90年代后半段，电气时代初期，电影尚处于萌芽期。",
+    "fun_fact": "地点位于巴黎大咖啡馆。"
+  },
+  {
+    "id": "olympics",
+    "title": "首届现代奥运会召开",
+    "year": 1896,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "19世纪90年代后半段，维多利亚时代末期，早于第一次世界大战。",
+    "fun_fact": "现代奥运复兴与古代奥运并不是同一年代。"
+  },
+  {
+    "id": "subwayny",
+    "title": "纽约首段 IRT 地铁开通",
+    "year": 1904,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪最初十年前半段，第一次世界大战前的美国进步时代。",
+    "fun_fact": "曼哈顿首段地下线路向公众开放。"
+  },
+  {
+    "id": "wright",
+    "title": "莱特兄弟实现首次受控动力飞行",
+    "year": 1903,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪最初十年前半段，第一次世界大战前，汽车也刚兴起。",
+    "fun_fact": "飞行地点是北卡罗来纳州基蒂霍克附近。"
+  },
+  {
+    "id": "ford",
+    "title": "福特汽车公司创立",
+    "year": 1903,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪最初十年前半段，第一次世界大战前，汽车工业刚起步。",
+    "fun_fact": "之后以流水线生产和 T 型车闻名。"
+  },
+  {
+    "id": "pepsi",
+    "title": "百事可乐获得 Pepsi-Cola 名称",
+    "year": 1898,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "19世纪90年代后半段，美国镀金时代尾声。",
+    "fun_fact": "它最早被称作 Brad’s Drink。"
+  },
+  {
+    "id": "nobelprize",
+    "title": "首届诺贝尔奖颁发",
+    "year": 1901,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪最初十年前半段，维多利亚时代结束前后。",
+    "fun_fact": "根据诺贝尔遗嘱设立的奖项首次颁发。"
+  },
+  {
+    "id": "einstein",
+    "title": "爱因斯坦发表狭义相对论论文",
+    "year": 1905,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪最初十年后半段，第一次世界大战前，现代物理学起步。",
+    "fun_fact": "同一年他还发表了多篇重要论文。"
+  },
+  {
+    "id": "sound",
+    "title": "《爵士歌手》上映",
+    "year": 1927,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪20年代后半段，大萧条之前，有声电影开始兴起。",
+    "fun_fact": "并非最早有声影片，但推动了商业电影向有声转型。"
+  },
+  {
+    "id": "titanic",
+    "title": "泰坦尼克号首航遇难",
+    "year": 1912,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪10年代前半段，第一次世界大战前的远洋客轮时代。",
+    "fun_fact": "这场海难发生于其横渡大西洋的首次航程。"
+  },
+  {
+    "id": "mona",
+    "title": "《蒙娜丽莎》在卢浮宫失窃",
+    "year": 1911,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪10年代前半段，第一次世界大战爆发前几年。",
+    "fun_fact": "画作两年后被寻回。"
+  },
+  {
+    "id": "fordline",
+    "title": "福特引入移动装配流水线",
+    "year": 1913,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪10年代前半段，第一次世界大战爆发前不久。",
+    "fun_fact": "这种生产组织方式推动了汽车普及。"
+  },
+  {
+    "id": "panama",
+    "title": "巴拿马运河正式通航",
+    "year": 1914,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪10年代前半段，与第一次世界大战爆发同年。",
+    "fun_fact": "运河改变了跨洋航运路线。"
+  },
+  {
+    "id": "bauhaus",
+    "title": "包豪斯学校成立",
+    "year": 1919,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪10年代后半段，第一次世界大战刚结束，魏玛共和国初期。",
+    "fun_fact": "其理念深刻影响建筑、工业设计与平面设计。"
+  },
+  {
+    "id": "disney",
+    "title": "迪士尼兄弟卡通工作室成立",
+    "year": 1923,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪20年代前半段，美国「咆哮的二十年代」。",
+    "fun_fact": "这家工作室成为后来迪士尼公司的起点。"
+  },
+  {
+    "id": "time",
+    "title": "《时代》杂志创刊",
+    "year": 1923,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪20年代前半段，美国「咆哮的二十年代」。",
+    "fun_fact": "杂志采用简明的新闻叙事方式。"
+  },
+  {
+    "id": "tv",
+    "title": "贝尔德公开演示机械电视",
+    "year": 1926,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪20年代后半段，两次世界大战之间，广播已先于电视兴起。",
+    "fun_fact": "早期电视设备与现代电视原理并不完全相同。"
+  },
+  {
+    "id": "chrysler",
+    "title": "克莱斯勒大厦落成",
+    "year": 1930,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪30年代前半段，华尔街股灾后不久。",
+    "fun_fact": "以装饰艺术风格与独特塔尖闻名。"
+  },
+  {
+    "id": "empire",
+    "title": "帝国大厦正式开放",
+    "year": 1931,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪30年代前半段，美国大萧条早期。",
+    "fun_fact": "一度成为世界最高建筑。"
+  },
+  {
+    "id": "lego",
+    "title": "乐高公司创立",
+    "year": 1932,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪30年代前半段，两次世界大战之间的大萧条时期。",
+    "fun_fact": "塑料积木是在后来才发展出来的。"
+  },
+  {
+    "id": "golden",
+    "title": "金门大桥正式开放",
+    "year": 1937,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪30年代后半段，美国大萧条后期，第二次世界大战之前。",
+    "fun_fact": "红橙色悬索桥成为著名地标。"
+  },
+  {
+    "id": "snowwhite",
+    "title": "《白雪公主和七个小矮人》首映",
+    "year": 1937,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪30年代后半段，有声电影已经兴起，第二次世界大战尚未爆发。",
+    "fun_fact": "它是迪士尼首部长篇动画电影。"
+  },
+  {
+    "id": "bbc",
+    "title": "BBC 开始常规电视服务",
+    "year": 1936,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪30年代后半段，两次世界大战之间，英国电视仍在起步。",
+    "fun_fact": "高分辨率的常规电视播出开始形成。"
+  },
+  {
+    "id": "nylon",
+    "title": "尼龙牙刷上市",
+    "year": 1938,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪30年代后半段，第二次世界大战爆发前不久。",
+    "fun_fact": "尼龙逐渐用于纤维和生活用品。"
+  },
+  {
+    "id": "z3",
+    "title": "楚泽 Z3 计算机完成",
+    "year": 1941,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪40年代前半段，第二次世界大战期间。",
+    "fun_fact": "它是早期可编程自动数字计算机的重要代表。"
+  },
+  {
+    "id": "un",
+    "title": "联合国正式成立",
+    "year": 1945,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪40年代后半段，第二次世界大战结束之际。",
+    "fun_fact": "《联合国宪章》正式生效标志其成立。"
+  },
+  {
+    "id": "eniac",
+    "title": "ENIAC 正式公开展示",
+    "year": 1946,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪40年代后半段，第二次世界大战刚结束，电子计算机开始公开亮相。",
+    "fun_fact": "它占据相当大的空间，与今天的计算机形成反差。"
+  },
+  {
+    "id": "transistor",
+    "title": "贝尔实验室展示晶体管",
+    "year": 1947,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪40年代后半段，第二次世界大战结束不久，冷战初期。",
+    "fun_fact": "晶体管是现代固态电子技术的基础之一。"
+  },
+  {
+    "id": "ikea",
+    "title": "宜家创立",
+    "year": 1943,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪40年代前半段，第二次世界大战期间。",
+    "fun_fact": "公司起初经营多类日用品。"
+  },
+  {
+    "id": "polaroid",
+    "title": "宝丽来首款即时成像相机上市",
+    "year": 1948,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪40年代后半段，第二次世界大战结束后不久。",
+    "fun_fact": "即时摄影比许多人想象得更早。"
+  },
+  {
+    "id": "universal",
+    "title": "《世界人权宣言》通过",
+    "year": 1948,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪40年代后半段，联合国成立不久、第二次世界大战结束后。",
+    "fun_fact": "这份宣言成为现代国际人权讨论的重要文件。"
+  },
+  {
+    "id": "mcdonald",
+    "title": "雷·克罗克开设其首家麦当劳加盟店",
+    "year": 1955,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪50年代后半段，美国战后郊区扩张和汽车普及时期。",
+    "fun_fact": "麦当劳兄弟的餐厅早已存在，此处取连锁扩张节点。"
+  },
+  {
+    "id": "dna",
+    "title": "DNA 双螺旋结构模型发表",
+    "year": 1953,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪50年代前半段，第二次世界大战后的首个十年。",
+    "fun_fact": "模型建立依赖多位研究者的工作。"
+  },
+  {
+    "id": "disneyland",
+    "title": "加州迪士尼乐园开园",
+    "year": 1955,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪50年代后半段，第二次世界大战结束约十年后。",
+    "fun_fact": "这是迪士尼首座主题乐园。"
+  },
+  {
+    "id": "sputnik",
+    "title": "首颗人造地球卫星发射",
+    "year": 1957,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪50年代后半段，美苏太空竞赛刚拉开序幕。",
+    "fun_fact": "苏联卫星 Sputnik 1 开始绕地运行。"
+  },
+  {
+    "id": "guggenheim",
+    "title": "纽约古根海姆博物馆新馆开放",
+    "year": 1959,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪50年代后半段，第二次世界大战结束十余年后，冷战初期。",
+    "fun_fact": "建筑由弗兰克·劳埃德·赖特设计。"
+  },
+  {
+    "id": "barbie",
+    "title": "芭比娃娃首次亮相",
+    "year": 1959,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪50年代后半段，美国战后婴儿潮时期。",
+    "fun_fact": "此后成为全球知名玩具品牌。"
+  },
+  {
+    "id": "laser",
+    "title": "梅曼演示首台工作激光器",
+    "year": 1960,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪60年代前半段，美苏太空竞赛初期，首次载人航天之前。",
+    "fun_fact": "采用红宝石晶体产生激光。"
+  },
+  {
+    "id": "gagarin",
+    "title": "加加林成为首位进入太空的人",
+    "year": 1961,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪60年代前半段，美苏太空竞赛初期，阿波罗登月之前。",
+    "fun_fact": "东方一号完成地球轨道飞行。"
+  },
+  {
+    "id": "beatles",
+    "title": "披头士发行首支英国单曲",
+    "year": 1962,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪60年代前半段，英国流行音乐走向全球的前夜。",
+    "fun_fact": "单曲名为《Love Me Do》。"
+  },
+  {
+    "id": "walmart",
+    "title": "首家沃尔玛门店开业",
+    "year": 1962,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪60年代前半段，美国战后消费扩张时期。",
+    "fun_fact": "第一家店位于美国阿肯色州。"
+  },
+  {
+    "id": "tokyo",
+    "title": "东京首次举办夏季奥运会",
+    "year": 1964,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪60年代前半段，日本战后经济高速增长时期。",
+    "fun_fact": "东京成为首个举办夏季奥运会的亚洲城市。"
+  },
+  {
+    "id": "shinkansen",
+    "title": "东海道新干线开通",
+    "year": 1964,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪60年代前半段，日本战后经济高速增长时期。",
+    "fun_fact": "线路连接东京和大阪地区。"
+  },
+  {
+    "id": "moore",
+    "title": "戈登·摩尔发表集成电路趋势预测",
+    "year": 1965,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪60年代后半段，阿波罗登月之前，集成电路开始发展。",
+    "fun_fact": "后来发展为著名的摩尔定律。"
+  },
+  {
+    "id": "star_trek",
+    "title": "《星际迷航》原版电视剧首播",
+    "year": 1966,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪60年代后半段，现实中的美苏太空竞赛正热。",
+    "fun_fact": "许多科幻设备早于现实产品的出现。"
+  },
+  {
+    "id": "firstatm",
+    "title": "巴克莱银行安装早期自动取款机",
+    "year": 1967,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪60年代后半段，英国进入银行卡与自动银行服务的早期。",
+    "fun_fact": "机器在伦敦恩菲尔德投入使用。"
+  },
+  {
+    "id": "apollo",
+    "title": "阿波罗 11 号登月",
+    "year": 1969,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪60年代后半段，冷战时期美苏太空竞赛高峰。",
+    "fun_fact": "人类首次踏上月球表面。"
+  },
+  {
+    "id": "arpanet",
+    "title": "ARPANET 传送首次主机间消息",
+    "year": 1969,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪60年代后半段，阿波罗登月的同一年。",
+    "fun_fact": "这一网络成为互联网技术发展的先驱之一。"
+  },
+  {
+    "id": "starbucks",
+    "title": "首家星巴克开业",
+    "year": 1971,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪70年代前半段，阿波罗首次登月后不久，早于个人电脑普及。",
+    "fun_fact": "第一家店位于西雅图派克市场附近。"
+  },
+  {
+    "id": "intel",
+    "title": "英特尔推出 4004 微处理器",
+    "year": 1971,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪70年代前半段，阿波罗首次登月后不久，个人电脑普及之前。",
+    "fun_fact": "它是早期商业微处理器的代表产品。"
+  },
+  {
+    "id": "sydney",
+    "title": "悉尼歌剧院正式开放",
+    "year": 1973,
+    "category": "建筑",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪70年代前半段，阿波罗载人登月计划结束前后。",
+    "fun_fact": "设计经历漫长建设过程。"
+  },
+  {
+    "id": "mobile",
+    "title": "库珀展示手持蜂窝电话通话",
+    "year": 1973,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪70年代前半段，第一轮石油危机前后，手机尚未商用。",
+    "fun_fact": "商用手持蜂窝电话在大约十年后上市。"
+  },
+  {
+    "id": "rubik",
+    "title": "鲁比克发明魔方原型",
+    "year": 1974,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪70年代前半段，冷战中期，家庭电脑尚未普及。",
+    "fun_fact": "原型后来发展成风靡世界的玩具。"
+  },
+  {
+    "id": "microsoft",
+    "title": "微软创立",
+    "year": 1975,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪70年代后半段，个人计算机产业刚起步。",
+    "fun_fact": "盖茨与艾伦创办软件公司。"
+  },
+  {
+    "id": "apple",
+    "title": "苹果公司创立",
+    "year": 1976,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪70年代后半段，个人计算机产业刚起步。",
+    "fun_fact": "最初产品为 Apple I 计算机。"
+  },
+  {
+    "id": "starwars",
+    "title": "首部《星球大战》电影上映",
+    "year": 1977,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪70年代后半段，阿波罗登月之后、第一架航天飞机升空之前。",
+    "fun_fact": "电影后来被称为《新希望》。"
+  },
+  {
+    "id": "walkman",
+    "title": "索尼推出 Walkman 随身听",
+    "year": 1979,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪70年代后半段，卡带流行、商业音乐 CD 尚未发售。",
+    "fun_fact": "磁带播放设备改变了个人听歌习惯。"
+  },
+  {
+    "id": "tetris",
+    "title": "《俄罗斯方块》诞生",
+    "year": 1984,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪80年代前半段，家用电脑和游戏机逐渐兴起的年代。",
+    "fun_fact": "由帕基特诺夫设计。"
+  },
+  {
+    "id": "cd",
+    "title": "商业音乐 CD 开始发售",
+    "year": 1982,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪80年代前半段，卡带仍流行，数字音乐光盘刚走向市场。",
+    "fun_fact": "光盘存储进入消费市场。"
+  },
+  {
+    "id": "mac",
+    "title": "初代 Macintosh 发布",
+    "year": 1984,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪80年代前半段，个人电脑逐渐进入家庭和办公场所。",
+    "fun_fact": "苹果推出面向消费者的图形界面个人电脑。"
+  },
+  {
+    "id": "ghibli",
+    "title": "吉卜力工作室成立",
+    "year": 1985,
+    "category": "商业",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪80年代后半段，日本泡沫经济成形前后。",
+    "fun_fact": "后来制作多部全球知名动画电影。"
+  },
+  {
+    "id": "nes",
+    "title": "任天堂 Family Computer 在日本上市",
+    "year": 1983,
+    "category": "商业",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪80年代前半段，家用电子游戏机兴起的年代。",
+    "fun_fact": "后来以不同名称进入海外市场。"
+  },
+  {
+    "id": "chernobyl",
+    "title": "切尔诺贝利核电站事故",
+    "year": 1986,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪80年代后半段，冷战后期，柏林墙倒塌之前。",
+    "fun_fact": "事故引发了广泛的核安全反思。"
+  },
+  {
+    "id": "pixel",
+    "title": "皮克斯成为独立公司",
+    "year": 1986,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪80年代后半段，个人电脑已出现，万维网提案尚未提交。",
+    "fun_fact": "它后来制作多部计算机动画长片。"
+  },
+  {
+    "id": "www",
+    "title": "伯纳斯-李提交万维网提案",
+    "year": 1989,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪80年代后半段，冷战接近尾声，柏林墙倒塌前后。",
+    "fun_fact": "万维网不等同于互联网本身。"
+  },
+  {
+    "id": "pyramidlouvre",
+    "title": "卢浮宫玻璃金字塔开放",
+    "year": 1989,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪80年代后半段，法国大革命爆发约两个世纪后。",
+    "fun_fact": "贝聿铭的设计与古典宫殿形成对比。"
+  },
+  {
+    "id": "hubble",
+    "title": "哈勃空间望远镜发射",
+    "year": 1990,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代前半段，冷战接近尾声，苏联解体之前。",
+    "fun_fact": "它在地球轨道上观测宇宙。"
+  },
+  {
+    "id": "linux",
+    "title": "Linux 内核首次公开发布",
+    "year": 1991,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代前半段，冷战结束前后，公众互联网普及之前。",
+    "fun_fact": "最初由林纳斯·托瓦兹开发。"
+  },
+  {
+    "id": "textmsg",
+    "title": "第一条短信发送",
+    "year": 1992,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代前半段，冷战刚结束，手机短信尚未普及。",
+    "fun_fact": "内容是圣诞祝福。"
+  },
+  {
+    "id": "eurodisney",
+    "title": "巴黎迪士尼乐园开园",
+    "year": 1992,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代前半段，冷战刚结束、欧盟正式成立之前。",
+    "fun_fact": "开业时名为 Euro Disneyland。"
+  },
+  {
+    "id": "dinos",
+    "title": "《侏罗纪公园》上映",
+    "year": 1993,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪90年代前半段，个人电脑逐渐普及，数字电影特效开始受到关注。",
+    "fun_fact": "电影结合计算机影像与实体模型。"
+  },
+  {
+    "id": "amazon",
+    "title": "亚马逊创立",
+    "year": 1994,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代前半段，万维网开始走向公众，早于互联网泡沫高峰。",
+    "fun_fact": "随后扩展为综合电商平台。"
+  },
+  {
+    "id": "toy",
+    "title": "《玩具总动员》上映",
+    "year": 1995,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代后半段，万维网兴起，电脑动画走向主流院线。",
+    "fun_fact": "它是皮克斯首部长篇电影。"
+  },
+  {
+    "id": "ebay",
+    "title": "eBay 前身 AuctionWeb 上线",
+    "year": 1995,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代后半段，万维网兴起、网络购物刚起步。",
+    "fun_fact": "它从个人网络拍卖起步。"
+  },
+  {
+    "id": "pokemon",
+    "title": "首批宝可梦电子游戏在日本发行",
+    "year": 1996,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪90年代后半段，掌机兴起，智能手机尚未出现。",
+    "fun_fact": "最初发行《红》《绿》版本。"
+  },
+  {
+    "id": "harry",
+    "title": "首部《哈利·波特》小说出版",
+    "year": 1997,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "20世纪90年代后半段，世纪之交前，网络书店刚兴起。",
+    "fun_fact": "书名为《哈利·波特与魔法石》。"
+  },
+  {
+    "id": "netflix",
+    "title": "Netflix 创立",
+    "year": 1997,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代后半段，互联网泡沫形成期，早于流媒体普及。",
+    "fun_fact": "流媒体业务在后来才推出。"
+  },
+  {
+    "id": "google",
+    "title": "谷歌公司成立",
+    "year": 1998,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代后半段，互联网泡沫形成期，智能手机普及之前。",
+    "fun_fact": "两位创始人从研究项目发展出搜索引擎。"
+  },
+  {
+    "id": "iss",
+    "title": "国际空间站首个模块发射",
+    "year": 1998,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代后半段，冷战结束后的第一个十年。",
+    "fun_fact": "空间站通过多次发射逐步组装。"
+  },
+  {
+    "id": "petronas",
+    "title": "吉隆坡双子塔落成",
+    "year": 1998,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代后半段，亚洲金融危机前后。",
+    "fun_fact": "双塔以空中连廊相接。"
+  },
+  {
+    "id": "napster",
+    "title": "Napster 音乐共享服务上线",
+    "year": 1999,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "20世纪90年代后半段，世纪之交，互联网泡沫尚未破裂。",
+    "fun_fact": "它引发了数字音乐传播方式的讨论。"
+  },
+  {
+    "id": "wikipedia",
+    "title": "维基百科上线",
+    "year": 2001,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年前半段，互联网泡沫破裂后的早期网页时代。",
+    "fun_fact": "志愿者可以共同编辑条目。"
+  },
+  {
+    "id": "ipod",
+    "title": "苹果发布首代 iPod",
+    "year": 2001,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年前半段，在线音乐刚起步，智能手机尚未普及。",
+    "fun_fact": "主打便携存储与播放。"
+  },
+  {
+    "id": "spider",
+    "title": "电影《蜘蛛侠》上映",
+    "year": 2002,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "21世纪最初十年前半段，世纪之交后的首批现代超级英雄大片时期。",
+    "fun_fact": "由山姆·雷米执导。"
+  },
+  {
+    "id": "skype",
+    "title": "Skype 首次发布",
+    "year": 2003,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年前半段，家用宽带刚开始普及。",
+    "fun_fact": "相隔很远的用户可以通过网络通信。"
+  },
+  {
+    "id": "tesla",
+    "title": "特斯拉公司成立",
+    "year": 2003,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年前半段，智能手机普及以前、现代电动车产业起步。",
+    "fun_fact": "首款量产车型在后来推出。"
+  },
+  {
+    "id": "facebook",
+    "title": "Facebook 上线",
+    "year": 2004,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年前半段，社交网站兴起，初代触屏 iPhone 尚未上市。",
+    "fun_fact": "最初面向哈佛大学学生。"
+  },
+  {
+    "id": "youtube",
+    "title": "YouTube 网站创立",
+    "year": 2005,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年后半段，线上视频兴起，初代触屏 iPhone 尚未上市。",
+    "fun_fact": "首段上传视频记录了一次动物园访问。"
+  },
+  {
+    "id": "wii",
+    "title": "任天堂 Wii 发售",
+    "year": 2006,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年后半段，宽带互联网和家用游戏机快速发展时期。",
+    "fun_fact": "游戏机以动作感应控制器著称。"
+  },
+  {
+    "id": "iphone",
+    "title": "初代 iPhone 上市",
+    "year": 2007,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年后半段，全球金融危机前不久，触屏手机时代开始。",
+    "fun_fact": "它结合电话、音乐播放与网络浏览。"
+  },
+  {
+    "id": "beijing",
+    "title": "北京首次举办夏季奥运会",
+    "year": 2008,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "21世纪最初十年后半段，全球金融危机前后。",
+    "fun_fact": "开幕式在国家体育场举行。"
+  },
+  {
+    "id": "birdnest",
+    "title": "国家体育场竣工",
+    "year": 2008,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年后半段，中国首次举办夏季奥运会前后。",
+    "fun_fact": "因独特钢结构外观被称为鸟巢。"
+  },
+  {
+    "id": "minecraft",
+    "title": "Minecraft 早期公开版本发布",
+    "year": 2009,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪最初十年后半段，全球金融危机之后不久，智能手机开始普及。",
+    "fun_fact": "正式发行是在 2011 年。"
+  },
+  {
+    "id": "burj",
+    "title": "哈利法塔正式开放",
+    "year": 2010,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代前半段，全球金融危机过后不久。",
+    "fun_fact": "曾刷新多项建筑高度纪录。"
+  },
+  {
+    "id": "instagram",
+    "title": "Instagram 上线",
+    "year": 2010,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代前半段，触屏智能手机开始进入大众市场。",
+    "fun_fact": "最初在 iOS 平台推出。"
+  },
+  {
+    "id": "wechat",
+    "title": "微信首版上线",
+    "year": 2011,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代前半段，中国移动互联网和智能手机兴起。",
+    "fun_fact": "语音和朋友圈等功能逐渐加入。"
+  },
+  {
+    "id": "curiosity",
+    "title": "好奇号火星车成功着陆",
+    "year": 2012,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代前半段，智能手机迅速普及、商业航天开始兴起的年代。",
+    "fun_fact": "它用于研究火星环境的宜居可能性。"
+  },
+  {
+    "id": "shanghai",
+    "title": "上海中心大厦建成",
+    "year": 2015,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代后半段，中国高铁与超高层建筑快速发展的阶段。",
+    "fun_fact": "其扭转外形有助于改善风荷载表现。"
+  },
+  {
+    "id": "alphago",
+    "title": "AlphaGo 与李世石进行围棋对局",
+    "year": 2016,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代后半段，深度学习兴起、大众生成式 AI 出现以前。",
+    "fun_fact": "人工智能围棋程序在系列赛中获胜。"
+  },
+  {
+    "id": "switch",
+    "title": "任天堂 Switch 发售",
+    "year": 2017,
+    "category": "商业",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代后半段，移动游戏已经普及、全球疫情尚未发生。",
+    "fun_fact": "玩家可以在多种游戏模式间切换。"
+  },
+  {
+    "id": "bridge",
+    "title": "港珠澳大桥通车",
+    "year": 2018,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代后半段，全球疫情前不久，中国跨海交通网络扩张时期。",
+    "fun_fact": "连接香港、珠海与澳门。"
+  },
+  {
+    "id": "blackhole",
+    "title": "首张黑洞阴影图像公布",
+    "year": 2019,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪10年代后半段，全球疫情前夕。",
+    "fun_fact": "图像来自全球射电望远镜协作观测。"
+  },
+  {
+    "id": "tokyo2020",
+    "title": "东京 2020 奥运会实际举办",
+    "year": 2021,
+    "category": "文化",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪20年代前半段，因全球疫情延期后举办的一届奥运会。",
+    "fun_fact": "赛事因疫情延期，仍保留原名称。"
+  },
+  {
+    "id": "webb",
+    "title": "詹姆斯·韦布空间望远镜发射",
+    "year": 2021,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪20年代前半段，全球疫情期间，哈勃望远镜已在轨多年。",
+    "fun_fact": "第一批全彩科学图像翌年发布。"
+  },
+  {
+    "id": "chatgpt",
+    "title": "ChatGPT 公开发布",
+    "year": 2022,
+    "category": "科技",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪20年代前半段，全球疫情后期，生成式人工智能走向大众。",
+    "fun_fact": "面向公众的研究预览开启。"
+  },
+  {
+    "id": "beijingwinter",
+    "title": "北京举办冬季奥运会",
+    "year": 2022,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "21世纪20年代前半段，因疫情延期的东京奥运会刚举办不久。",
+    "fun_fact": "北京由此成为同时举办夏奥与冬奥的城市。"
+  },
+  {
+    "id": "sphere",
+    "title": "拉斯维加斯 Sphere 场馆开幕",
+    "year": 2023,
+    "category": "建筑",
+    "bias_tag": "look_new_act_old",
+    "hint": "21世纪20年代前半段，全球疫情后，大型沉浸式演出重新活跃。",
+    "fun_fact": "外部与内部配备大型显示系统。"
+  },
+  {
+    "id": "paris",
+    "title": "巴黎第三次举办夏季奥运会",
+    "year": 2024,
+    "category": "文化",
+    "bias_tag": "look_old_act_new",
+    "hint": "21世纪20年代前半段，北京冬奥会之后的下一届夏季奥运会。",
+    "fun_fact": "巴黎上一次举办夏奥是在 1924 年。"
+  }
+]
