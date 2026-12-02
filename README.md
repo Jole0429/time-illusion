@@ -18,6 +18,12 @@ npm run preview
 
 如果是从压缩包解压出来的，直接双击项目根目录的 `play-offline.html` 即可试玩，不需要终端。源码仓库可在构建后执行 `node scripts/make-standalone.mjs play-offline.html` 重新生成。该文件内嵌题库、样式与脚本，不请求外部资源；本地文件的成绩存储是否跨打开保留由浏览器策略决定。
 
+## 线上地址与重新发布
+
+- 线上：<https://jole0429.github.io/time-illusion/>（仓库 `main` 存源码，`gh-pages` 存构建产物）
+- 改完代码重新发布：`bash scripts/deploy-pages.sh`（自动 build、刷新单文件版、推送 gh-pages，约 1 分钟生效）
+
+
 ## 工程结构
 
 ```text
